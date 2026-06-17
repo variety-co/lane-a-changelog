@@ -17,3 +17,4 @@ build/
 !.vscode/settings.json
 *.tsbuildinfo
 next-env.d.ts
+.vercel
