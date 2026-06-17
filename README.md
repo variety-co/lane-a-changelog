@@ -7,7 +7,7 @@ in [VAR-57](/VAR/issues/VAR-57); gates the MVP build in
 
 **This is not the product.** It is a hero + benefits + sample changelog mock +
 pricing teaser + email waitlist, used to measure visitor→signup conversion
-before any product code is written. Working name **"Shiplog"** is provisional
+before any product code is written. Working name **"Mergelog"** is provisional
 (pending CEO/Designer brand call).
 
 ## Stack ($0/mo)

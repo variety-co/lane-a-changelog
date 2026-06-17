@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-const APP_NAME = process.env.NEXT_PUBLIC_APP_NAME ?? "Shiplog";
+const APP_NAME = process.env.NEXT_PUBLIC_APP_NAME ?? "Mergelog";
 
 export const metadata = { title: `Privacy — ${APP_NAME}` };
 

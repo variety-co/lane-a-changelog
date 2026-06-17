@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { WaitlistForm } from "./waitlist-form";
 
-const APP_NAME = process.env.NEXT_PUBLIC_APP_NAME ?? "Shiplog";
+const APP_NAME = process.env.NEXT_PUBLIC_APP_NAME ?? "Mergelog";
 
 export default function HomePage() {
   return (

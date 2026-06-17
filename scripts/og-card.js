@@ -1,4 +1,4 @@
-// Shiplog (Lane A) — OG social card generator (VAR-62)
+// Mergelog (Lane A) — OG social card generator (VAR-62)
 // Produces a 1200x630 OG/Twitter card for the demand-test landing page.
 // Cribbed from lane-c/var32-og-card/og-card.js — same Variety/Lane C v0 brand tokens
 // (ink/paper/signal + Lato). Re-runnable: edit TITLE_LINES / SUBHEAD / META below.
@@ -25,7 +25,7 @@ const TOKENS = {
 };
 
 // --- Card copy (single source of truth) --------------------------------------
-const WORDMARK = "Shiplog";
+const WORDMARK = "Mergelog";
 const TITLE_LINES = ["Changelogs that", "ship themselves."];
 const SUBHEAD = "Auto-drafted from your merged PRs & shipped Linear issues.";
 const PILLS = ["New", "Improved", "Fixed"]; // the changelog grouping
@@ -99,7 +99,7 @@ function buildSvg({ variant }) {
   <rect width="${W}" height="${H}" fill="${canvas}" />
   <rect x="${accentX}" y="60" width="${accentW}" height="${H - 120}" fill="${accent}" />
 
-  <!-- Wordmark with signal dot (matches site "Shiplog." mark) -->
+  <!-- Wordmark with signal dot (matches site "Mergelog." mark) -->
   <text x="${padX}" y="${wordmarkY}" font-family="${TOKENS.font}" font-weight="900" font-size="${wordmarkSize}" fill="${textPrimary}" letter-spacing="-1">${esc(WORDMARK)}<tspan fill="${accent}">.</tspan></text>
   <line x1="${padX}" y1="${wordmarkY + 18}" x2="${padX + 64}" y2="${wordmarkY + 18}" stroke="${accent}" stroke-width="4" />
 

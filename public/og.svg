@@ -2,8 +2,8 @@
   <rect width="1200" height="630" fill="#0F172A" />
   <rect x="1116" y="60" width="24" height="510" fill="#FBBF24" />
 
-  <!-- Wordmark with signal dot (matches site "Shiplog." mark) -->
-  <text x="70" y="110" font-family="Lato" font-weight="900" font-size="38" fill="#FAFAF7" letter-spacing="-1">Shiplog<tspan fill="#FBBF24">.</tspan></text>
+  <!-- Wordmark with signal dot (matches site "Mergelog." mark) -->
+  <text x="70" y="110" font-family="Lato" font-weight="900" font-size="38" fill="#FAFAF7" letter-spacing="-1">Mergelog<tspan fill="#FBBF24">.</tspan></text>
   <line x1="70" y1="128" x2="134" y2="128" stroke="#FBBF24" stroke-width="4" />
 
   <!-- Title -->

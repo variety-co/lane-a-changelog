@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/react";
 import "./globals.css";
 
-const APP_NAME = process.env.NEXT_PUBLIC_APP_NAME ?? "Shiplog";
+const APP_NAME = process.env.NEXT_PUBLIC_APP_NAME ?? "Mergelog";
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://lane-a-changelog.vercel.app";
 
